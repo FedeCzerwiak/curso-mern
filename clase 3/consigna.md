@@ -1,0 +1,1 @@
+Crear una app de React que incluya un listado de productos/elementos. Utilizar componentes para mostrar cada elemento y que el listado surja de un archivo externo al código (Lista en JS, .json, xml, etc.). (Similar a lo que vimos en la clase de hoy). Les recomiendo utlizar, como vimos antes, archivos JSX para poder trabajar con mas facilidad.
