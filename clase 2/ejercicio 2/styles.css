@@ -1,0 +1,21 @@
+h1{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+}
+h2{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: medium;
+    text-align: center;
+}
+p{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: small;
+    text-align: center;
+    color: darkgrey;
+}
+input {
+    display: block;
+    text-align: center;
+    margin: auto;
+    margin-bottom: 15px;
+}
