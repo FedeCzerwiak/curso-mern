@@ -1,0 +1,26 @@
+.ProductoCarrito {
+    width: 300px;
+    border-radius: 20px;
+    box-shadow: 2px 2px 5px;
+    background-color: darksalmon;
+    padding: 10px;
+    text-align: center;
+    border: solid #444;
+}
+
+.Carrito h1 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+}
+
+.CarritoLista {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}

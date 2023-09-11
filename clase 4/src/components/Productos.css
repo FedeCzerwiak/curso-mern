@@ -1,0 +1,9 @@
+.Productos {
+    width: 300px;
+    border-radius: 20px;
+    box-shadow: 2px 2px 5px;
+    background-color: aqua;
+    padding: 10px;
+    text-align: center;
+    border: solid #444;
+}
